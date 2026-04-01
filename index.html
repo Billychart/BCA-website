@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benin Christian Assembly</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* ===== ANIMATIONS ===== */
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-slideUp {
+      animation: slideUp 1.5s ease-out forwards;
+    }
+
+    @keyframes fadeInOut {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 1; }
+    }
+
+    .animate-fade {
+      animation: fadeInOut 4s ease-in-out infinite;
+    }
+
+    /* ===== 🔥 ADD THIS FOR MOBILE NAV ===== */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: black;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+        cursor: pointer;
+        font-size: 28px;
+        color: white;
+      }
+    }
+
+    /* Hide menu icon on desktop */
+    .menu-toggle {
+      display: none;
+    }
+  </style>
+
+</head>
+<body class="bg-gradient-to-b from-white to-sky-200 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="flex-col md:flex-row flex justify-between items-center sm:px-4 sm:py-3 sm:bg-opacity-100 sm:bg-gradient-to-r from-black via-gray-800 to-black text-white h-fit fixed w-full z-20">
+
+    <div class="flex justify-between w-full  max-sm:bg-gradient-to-r from-black via-gray-800 to-black px-4 py-3 sm:px-0 sm:py-0">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <img src="./nblogo.png" alt="BCA Logo" class="h-10 w-auto">
+        <h1 class="ml-2 text-xl font-bold text-yellow-500">Benin Christian Assembly</h1>
+      </div>
+    
+      <!-- Hamburger Icon (Mobile Only) -->
+      <button class="toggleMenu-btn md:hidden text-3xl text-white">
+        <span class="hamburger_icon">
+          ☰
+        </span>
+        <span class="close-modal_icon hidden">
+          &#10005;
+        </span>
+    </button>
+    </div>
+
+  <!-- Navigation -->
+  <nav id="navLinks" class="hidden md:flex flex-col md:flex-row bg-black md:bg-transparent text-white top-16 left-0 p-4 space-y-3 md:static md:p-0 md:space-y-0 md:space-x-6 w-full md:w-fit bg-opacity-80">
+
+    <a href="#home" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Home</a>
+
+<a href="#about" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">About</a>
+
+<a href="#leadership" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Leadership</a>
+
+<a href="#sermons" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Sermons</a>
+
+<a href="#live" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Live</a>
+
+<a href="#events" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Events</a>
+
+<a href="#contact" class="block py-2 md:py-0 hover:text-yellow-400 transition duration-300">Contact</a>
+  </nav>
+
+</header>
+
+  <!-- Hero Section -->
+<section id="home" class="relative h-[500px] flex items-center justify-center text-center text-white">
+
+  <!-- Background Image -->
+  <div class="absolute inset-0 bg-[url('church.png')] bg-cover bg-center"></div>
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 px-4">
+    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
+      Welcome to BCA
+    </h1>
+    <p class="animate-fade text-lg md:text-2xl text-gray-200">
+      A place of worship, growth, and divine encounter.
+    </p>
+
+    <!-- Button -->
+    <a href="#about" class="inline-block mt-6 bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition">
+      Learn More
+    </a>
+  </div>
+
+</section>
+
+  <!-- About Section -->
+<section id="about" class="p-10 bg-white text-gray-800">
+
+  <h2 class="text-3xl font-bold mb-4 text-yellow-500">About the Church</h2>
+    <p class="mt-4">Benin Christian Assembly was founded in June 1984 in Benin City, Edo State, Nigeria, by Pastor Samuel Enejeta Urie. The church began in Uwasota, where members gathered under a simple wooden structure beside a mango tree from 1984 to 1987, building a strong foundation of faith.
+In 1987, the church moved to Aruosaghe Street, worshipping in a former restaurant building until 1991. This period was marked by powerful spiritual experiences, growth, and significant trials that strengthened the church.
+Later in 1991, the congregation briefly met at the pastor’s residence on 2nd West Circular Road before relocating to Agadagudu Street, where it continued to grow for several years.
+In 2002, the church secured its permanent site at 15 Davies Street, Garrick Layout, Siluko Road, marking a new phase of stability and expansion.
+Today, Benin Christian Assembly stands as a testament to God’s faithfulness—from humble beginnings under a mango tree to a thriving place of worship.</p>
+  </section>
+
+  <!-- Leadership -->
+  <section id="pastor" class="p-10 bg-gray-100">
+    <h2 class="text-3xl font-bold text-yellow-600">Pastor & Leadership</h2>
+    <div class="grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 mt-6">
+      <div class="bg-white p-4 shadow rounded w-fit">
+        <img src="Pastor.png" class="rounded" width="450" alt="Senior Pastor">
+        <h3 class="font-bold mt-2">REV. SAMUEL URIE</h3>
+      </div>
+      <p>Pastor Samuel Urie, born on November 11, 1955, is a dedicated servant of God whose life reflects grace, spiritual hunger, and divine revelation.
+He was raised in a church environment where attending services was part of daily life, though his early involvement was more by routine than deep understanding. However, during his school years, his life began to change as he developed a strong desire to know God more personally. Through Christian books and teachings, his mind was opened, and his hunger for truth grew.
+Life challenges, including family circumstances and personal struggles, led him into deeper reflection and a sincere search for direction. In this process, by the grace of God, he encountered the Message of the Hour. Though he initially struggled to fully understand it, his persistence in studying and seeking led to a clear revelation of the truth.
+This encounter transformed his life completely, leading him to fully surrender to Christ and commit himself to the work of God. He became actively involved in ministry, contributing faithfully even in humble beginnings and small gatherings.
+Pastor Samuel Urie’s life stands as a testimony that those who genuinely seek truth will find it, and that God’s grace is sufficient to guide every sincere heart into His perfect will</p>
+    </div>
+  </section>
+
+   <!-- Doctrine & Beliefs -->
+  <section class="p-10">
+    <h2 class="text-3xl font-bold text-yellow-600">Doctrine & Beliefs</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+      <div>
+    <p class="mt-4">We believe in the full Gospel of Jesus Christ, upholding the absolute authority of the Bible as the inspired and infallible Word of God, and affirming that salvation comes solely by grace through faith. We teach the importance of water baptism, the infilling and guidance of the Holy Spirit, and of holiness as the true evidence of a transformed believer. Our doctrine is firmly rooted in the Word of God and the revealed truth of Jesus Christ. Furthermore, we hold that the teachings of William Branham do not constitute a new creed or denomination, but rather represent the full restoration of the original Apostolic Faith, as ordained in the early Church, for the end-time Laodicean Church Age. This message calls believers back to the purity, power, and foundational truths of the apostolic era, preparing the Bride of Christ for His return.</p>
+      </div>
+    <div class="p-4 bg-white w-fit">
+        <img width="450" src="sermon and bible.jpeg" class="rounded shadow" />
+      </div>
+  </section>
+
+   <!-- William Marrion Branham -->
+  <section class="p-10 bg-gray-100">
+    <h2 class="text-3xl font-bold text-yellow-600">About William Marrion Branham</h2>
+    <div class="grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 items-center">
+      <div class="p-4 bg-white w-fit">
+        <img width="450" src="wmb.jpg" class="rounded shadow" />
+      </div>
+      <div>
+        <p>William Branham (we call him Brother Branham) began his life in the Spring of 1909. He was born into the poorest of families, deep in the hills of southern Kentucky. Within minutes of his birth in a tiny one-room cabin, a strange Light entered the room and hovered over the bed where he was laying. It was the beginning of a supernatural life that would change the face of the modern Christian world.
+
+With an alcoholic father and little to no religion at home, he didn’t have much of a chance. Yet, against all odds, Brother Branham grew up to be a mighty man of God. At about 38 years old, he was praying in a small trapping cabin just north of his home in Jeffersonville, Indiana. It was then, late into the night, that the Angel of the Lord visited him and gave him the commission to pray for the sick.
+
+Among other things, the Angel told him:
+
+<p><b>“If you get the people to believe you, and be sincere when you pray, nothing shall stand before your prayers, not even cancer.”</b></p>
+
+
+All the doubts were gone. Brother Branham now had his commission and boldly stepped forward. A world-wide healing revival had begun.
+
+Brother Branham’s ministry marked the greatest outpouring of the Holy Spirit since the day of Pentecost. Hundreds of thousands attended the Branham campaigns. Thousands were healed in the Name of the Lord Jesus Christ. Other evangelists such as Oral Roberts, T.L. Osborne, and A.A. Allen soon followed Brother Branham and started their own healing revivals. The Lord rained down His blessings like never before. The healing hand of Jesus Christ had once again touched His people.
+
+Brother Branham’s ministry had no equal. He proved that Jesus Christ is as alive today as He was when He walked the shores of Galilee. Like the apostle Paul, Brother Branham showed that the Gospel is not in word only, but also in power! Revelation of the hidden mysteries and the manifested power of God had come together in one, very special ministry. Notably, as the scribes recorded the sermons of the biblical prophets, his sermons were recorded onto magnetic tape. Today, we cherish those recordings.
+
+Brother Branham passed away as a result of a tragic car crash in December, 1965. God took His servant home, but He left us with those precious recordings that we hold so dear to our hearts.</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Sermons -->
+  <section id="sermons" class="p-10">
+    <h2 class="text-3xl font-bold text-yellow-600">Sermons & Messages</h2>
+   <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+
+  <!-- Video 1 -->
+  <iframe class="w-full h-64 rounded"
+    src="https://www.youtube.com/embed/FS5sKgfp3WI"
+    title="Sermon 1"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+
+  <!-- Video 2 -->
+  <iframe class="w-full h-64 rounded"
+    src="https://www.youtube.com/embed/yPVtmWPy1iU"
+    title="Sermon 2"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+
+  <!-- Video 3 -->
+  <iframe class="w-full h-64 rounded"
+    src="https://www.youtube.com/embed/Er5cmP9S4VQ"
+    title="Sermon 3"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+
+</div>
+  </section>
+
+  <!-- Live Streaming -->
+  <section id="live" class="p-10 bg-gray-100">
+  <h2 class="text-3xl font-bold text-yellow-600">Live Streaming</h2>
+  <p>Join our live services online.</p>
+
+  <div class="mt-4 flex gap-4">
+    <a href="https://www.facebook.com/beninchristianassembly" target="_blank"
+       class="bg-blue-600 text-white px-4 py-2 rounded">
+       Watch on Facebook
+    </a>
+
+    <a href="https://youtube.com/@bc-assembly?si=9AL1GTSlFM_eNJqN" target="_blank"
+       class="bg-red-600 text-white px-4 py-2 rounded">
+       Watch on YouTube
+    </a>
+  </div>
+</section>
+
+  <!-- Events -->
+  <section id="events" class="p-10">
+    <h2 class="text-3xl font-bold text-yellow-600">Events & Announcements</h2>
+    <ul class="mt-4 list-disc pl-5">
+      <li>Sunday Service - 9:00 AM</li>
+      <li>Midweek Prayer meeting - Wednesday 4:00 PM</li>
+      <li>Weekend Friday service -Friday 4:00 PM</li>
+      <li>youth service(2weeks interval) - friday 4:00 PM</li>
+      <li>youth service(2weeks interval) - Sunday 2:30 PM</li>
+      <li class="mt-3">
+       <a href="#convention" class="block bg-yellow-100 border-l-4 border-yellow-500 p-3 rounded-lg hover:bg-yellow-200 transition">
+    <strong>CONVENTION</strong><br>
+    2nd Week Every February
+  </a>
+</li>
+    </ul>
+  </section>
+
+  <!-- Giving -->
+ <!-- Giving Section -->
+<section id="give" class="p-10 bg-gray-100 text-center">
+  <h2 class="text-3xl font-bold text-yellow-600">Online Giving / Donations</h2>
+  <p class="mt-2">Support the work of God through your giving.</p>
+
+  <!-- Button -->
+  <button 
+  class="bg-yellow-500 text-black px-4 py-2 mt-4 rounded-full hover:bg-yellow-400 transition"
+  onclick="openModal()">
+  SUPPORT
+</button>
+</section>
+
+<!-- Modal -->
+<div 
+  id="donationModal" 
+  class="modal-overlay"
+  onclick="closeModal()">
+
+  <div 
+    class="modal-content"
+    onclick="event.stopPropagation()">
+
+    <!-- Header -->
+    <div class="modal-header">
+      <button class="close-btn" onclick="closeModal()">✖</button>
+      <h3>🙏 Church Account Information</h3>
+      <p>Your generous donation supports God's work.</p>
+      <p>for futher information call: 08053678321.</p>
+    </div>
+
+    <!-- Body -->
+    <div class="modal-body">
+
+      <div class="account-card">
+       <p><strong>Bank:</strong> First Bank of Nigeria</p>
+      <p><strong>Account Name:</strong> Benin Christian Assembly</p>
+
+      <p style="font-size:18px; font-weight:bold; margin-top:10px;">
+    3068595992
+  </p>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Styles -->
+<style>
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.close-btn {
+  float: right;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.account-card {
+  background: #f3f3f3;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+</style>
+
+<!-- Script -->
+<script>
+function openModal() {
+  document.getElementById("donationModal").style.display = "flex";
+}
+
+function closeModal() {
+  document.getElementById("donationModal").style.display = "none";
+}
+</script>
+
+  <!-- Prayer Request & Thankgiving-->
+  <section class="p-10">
+  <h2 class="text-3xl font-bold text-yellow-600">Prayer Request & thankgiving</h2>
+
+  <form action="https://formsubmit.co/beninchristianassembly1@gmail.com" method="POST">
+
+  <!-- Name -->
+  <input 
+    name="name"
+    placeholder="Your Name"
+    required
+    class="w-full p-3 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-yellow-500"
+  >
+
+  <!-- Select Type -->
+  <select 
+    name="type" 
+    required 
+    class="w-full p-3 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-yellow-500"
+  >
+    <option value="">Select Type</option>
+    <option value="Prayer Request">🙏 Prayer Request</option>
+    <option value="Thanksgiving">🎉 Thanksgiving</option>
+  </select>
+
+  <!-- Message -->
+  <textarea 
+    name="message"
+    placeholder="Write your message..."
+    rows="4"
+    required
+    class="w-full p-3 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-yellow-500"
+  ></textarea>
+
+  <!-- Button -->
+    <button 
+    type="submit"
+    class="w-full bg-yellow-500 text-black font-semibold py-3 rounded-lg hover:bg-yellow-600 transition duration-300 shadow-md"
+  >
+    Submit Request
+  </button>
+
+  <!-- Optional Hidden -->
+  <input type="hidden" name="_captcha" value="false">
+
+</form>
+</section>
+
+  <!-- Media Gallery -->
+  <section class="p-10 bg-gray-100">
+    <h2 class="text-3xl font-bold text-yellow-600">Media Gallery</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+      <img src="church view 1.jpeg" />
+      <img src="church view 2.jpeg" />
+    </div>
+  </section>
+
+  <!-- Quote Of The Week -->
+  <section class="p-10">
+    <h2 class="text-3xl font-bold text-yellow-600">Quote Of The Week</h2>
+    <div class="grid grid-cols-1 md:grid-cols-[auto_1fr] gap-6 mt-6">
+      <div class="bg-white p-4 shadow rounded w-fit">
+        <img src="QUOTE image.jpeg" class="rounded" width="450">
+      
+      </div>
+    <p>You pull out a bunch of change. There is pennies, nickels, dimes, quarters, half of dollars, dollar, all in coins. Now, that's what the world is, in God's hand. There is some people that just can have a penny's worth of it, and God can only use them in a penny way. That's all they can buy. Don't reject them. If they can't believe the real Truth, don't turn them down, don't kick them out and say they're not in It, because God uses pennies sometime.
+Lot was just a penny, Abraham was a silver dollar, so it taken a hundred Lots to make an Abraham. And so will it take…A hundred carnal believers will never stand in the presence of a genuine Christian that's separated from the carnal things of the world, living in Christ Jesus, where the Word can flow through him.
+He can only take a penny's worth; that's all he's got.</p>
+  </section>
+
+  <!-- Convention Contribution -->
+  <section class="p-10 bg-gray-100">
+    <h2 class="text-3xl font-bold text-yellow-600">Convention Contribution</h2>
+    <section id="convention">
+  <h2>Convention Contribution</h2>
+  <button>Contribute</button>
+</section>
+
+    <!-- Button -->
+  <button 
+  class="bg-yellow-500 text-black px-4 py-2 mt-4 rounded-full hover:bg-yellow-400 transition"
+  onclick="openModal()">
+  Contribute
+</button>
+    
+  </section>
+
+  <!-- Modal -->
+<div 
+  id="donationModal" 
+  class="modal-overlay"
+  onclick="closeModal()">
+
+  <div 
+    class="modal-content"
+    onclick="event.stopPropagation()">
+
+    <!-- Header -->
+    <div class="modal-header">
+      <button class="close-btn" onclick="closeModal()">✖</button>
+      <h3>🙏 Church Account Information</h3>
+      <p>for CONVENTION SUPPORT.</p>
+      <p>for futher information call: 08053678321.</p>
+    </div>
+
+    <!-- Body -->
+    <div class="modal-body">
+
+      <div class="account-card">
+      <p><strong>Bank:</strong> First Bank of Nigeria</p>
+      <p><strong>Account Name:</strong> Benin Christian Assembly</p>
+
+      <p style="font-size:18px; font-weight:bold; margin-top:10px;">
+    3068595992
+  </p>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Styles -->
+<style>
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #ffffff;
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease;
+  text-align: center;
+}
+
+.modal-header h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+}
+
+.contact {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 22px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.account-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+</style>
+
+<!-- Script -->
+<script>
+function openModal() {
+  document.getElementById("donationModal").style.display = "flex";
+}
+
+function closeModal() {
+  document.getElementById("donationModal").style.display = "none";
+}
+</script>
+
+  <!-- Contact -->
+  <footer id="contact" class="bg-black text-white p-6 text-center">
+    <p>Contact us: beninchristianassembly1@gmail.com | +234 9077684016, 08053684638</p>
+    <p class="mt-2">&copy; 2026 Benin Christian Assembly</p>
+  </footer>
+  <script>
+  // Existing code above...
+
+  const navLinksItems = document.querySelectorAll("#navLinks a");
+  const menu = document.getElementById("navLinks");
+  const closeIcon = document.querySelector(".close-modal_icon");
+  const hamburgerIcon = document.querySelector(".hamburger_icon");
+
+  navLinksItems.forEach(link => {
+    link.addEventListener("click", () => {
+      menu.classList.add("hidden");
+      closeIcon.classList.add("hidden");
+      hamburgerIcon.classList.remove("hidden");
+    });
+  });
+</script>
+<script>
+  const toggleMenuBtn = document.querySelector(".toggleMenu-btn")
+  let isMobileMenuOpen = false;
+function toggleMenu() {
+  var menu = document.getElementById("navLinks");
+  const closeModalIcon = document.querySelector(".close-modal_icon")
+  const hamburgerIcon = document.querySelector(".hamburger_icon")
+
+  if (menu.classList.contains("hidden")) {
+    menu.classList.remove("hidden");
+  } else {
+    menu.classList.add("hidden");   
+  }
+  closeModalIcon.classList.toggle('hidden')
+  hamburgerIcon.classList.toggle('hidden')
+}
+
+toggleMenuBtn.addEventListener('click', toggleMenu)
+</script>
+
+</body>
+</html>
